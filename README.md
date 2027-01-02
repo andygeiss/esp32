@@ -180,7 +180,7 @@ ESP-IDF compiles through the `espressif/arduino-esp32` component.
 
 ## Baseline deviations
 
-This project follows the [engineering baseline](https://github.com/andygeiss/baseline)
+This project follows the [engineering baseline](https://github.com/engineering-baseline/dev)
 as a **CLI tool**, the closest of its three project types. Below is every rule it
 waives, every rule it meets by another route, and the one dependency it has to
 justify.
@@ -228,4 +228,4 @@ Both keep the race detector, shuffling and the other build checks.
 Use `make ci-full` for production. A new checkout, changed build settings,
 sensitive paths and unmapped changes also run the full suite. Keep
 [the selector](scripts/testscope.go) in sync with the
-[engineering baseline](https://github.com/andygeiss/baseline/blob/v6.1.0/operations/ci.md#selecting-tests).
+[engineering baseline](https://github.com/engineering-baseline/dev/blob/v6.1.0/operations/ci.md#selecting-tests).
