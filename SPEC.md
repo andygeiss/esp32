@@ -23,5 +23,5 @@ the mistake in a second, and the hardware only sees code that already works.
   but Go, the way esp32-watch's does.
 
 **Done means.** The CLI checklist in the
-[engineering baseline](https://github.com/andygeiss/baseline) is walked, and
+[engineering baseline](https://github.com/engineering-baseline/dev) is walked, and
 `make ci` is green.
